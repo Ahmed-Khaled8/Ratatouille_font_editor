@@ -15,10 +15,14 @@ It takes a standard BMFONT file (in XML format) and converts it into the specifi
 <div align="center">
 <img width="458" height="288" alt="1" src="https://github.com/user-attachments/assets/6a0f1ffd-07c5-4bcd-9aa9-fb163c1ae175" />
 </div>
+
 ---
+
 
 <div align="center">
   <img width="1276" height="738" alt="Capture" src="https://github.com/user-attachments/assets/89b6a576-c402-48cb-9fc6-3148515325af" />
 </div>
+
 ---
+
 Done!
